@@ -1,0 +1,124 @@
+{
+ "generated_at": "2026-12-20T20:01:48+05:30",
+ "updated_at": "2026-12-20T20:01:48+05:30",
+ "source": "https://gmptoday.in",
+ "docs": "https://gmptoday.in/api/",
+ "license": "CC-BY-4.0",
+ "attribution": "Data from gmptoday.in (https://gmptoday.in)",
+ "sample": true,
+ "n_ipos_in_sample": 3,
+ "n_ipos_tracked": 18,
+ "full_data": "https://gmptoday.in",
+ "trackers": [
+  {
+   "key": "gmpwatch",
+   "name": "GMP Watch",
+   "url": "https://www.gmpwatch.in/",
+   "responded": true
+  },
+  {
+   "key": "ipoindex",
+   "name": "IPO Index",
+   "url": "https://ipoindex.in/",
+   "responded": true
+  },
+  {
+   "key": "ipomarket",
+   "name": "IPO Market",
+   "url": "https://www.ipomarket.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipo360",
+   "name": "IPO 360",
+   "url": "https://www.ipo360.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipotrack",
+   "name": "IPO Track",
+   "url": "https://ipotrack.in/",
+   "responded": true
+  },
+  {
+   "key": "niftytrader",
+   "name": "NiftyTrader",
+   "url": "https://www.niftytrader.in/ipo/gmp",
+   "responded": false
+  },
+  {
+   "key": "ipowiz",
+   "name": "IPOwiz",
+   "url": "https://www.ipowiz.in/ipo-grey-market-premium-live-ipo-gmp",
+   "responded": true
+  }
+ ],
+ "ipos": [
+  {
+   "name": "Anjali Labtech",
+   "slug": "anjali-labtech",
+   "url": "https://gmptoday.in/ipo/anjali-labtech/",
+   "type": "Mainboard",
+   "status": "Open",
+   "bidding": "18–22 Dec",
+   "open_date": "2026-12-18",
+   "close_date": "2026-12-22",
+   "allotment_date": "23 Dec",
+   "listing_date": "28 Dec",
+   "price_band": 539.0,
+   "lot_size": 27,
+   "min_investment": 14553.0,
+   "issue_size": "₹1100 Cr",
+   "gmp_median": 266.0,
+   "gmp_min": 262.0,
+   "gmp_max": 304.0,
+   "gmp_sources": 5,
+   "est_listing_gain_pct": 49.35,
+   "subscription": 3.09
+  },
+  {
+   "name": "Carlsberg India",
+   "slug": "carlsberg-india",
+   "url": "https://gmptoday.in/ipo/carlsberg-india/",
+   "type": "Mainboard",
+   "status": "Open",
+   "bidding": "17–21 Dec",
+   "open_date": "2026-12-17",
+   "close_date": "2026-12-21",
+   "allotment_date": "22 Dec",
+   "listing_date": "24 Dec",
+   "price_band": 425.0,
+   "lot_size": 35,
+   "min_investment": 14875.0,
+   "issue_size": "₹3672.80 Cr",
+   "gmp_median": 90.0,
+   "gmp_min": 86.0,
+   "gmp_max": 98.0,
+   "gmp_sources": 6,
+   "est_listing_gain_pct": 21.18,
+   "subscription": 2.32
+  },
+  {
+   "name": "Supreet Chemicals",
+   "slug": "supreet-chemicals-ltd",
+   "url": "https://gmptoday.in/ipo/supreet-chemicals-ltd/",
+   "type": "Mainboard",
+   "status": "Upcoming",
+   "bidding": null,
+   "open_date": null,
+   "close_date": null,
+   "allotment_date": null,
+   "listing_date": null,
+   "price_band": 142.0,
+   "lot_size": null,
+   "min_investment": null,
+   "issue_size": null,
+   "gmp_median": 10.0,
+   "gmp_min": 0.0,
+   "gmp_max": 10.0,
+   "gmp_sources": 3,
+   "est_listing_gain_pct": 7.04,
+   "subscription": null
+  }
+ ]
+}

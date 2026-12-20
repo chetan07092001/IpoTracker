@@ -1,0 +1,522 @@
+{
+ "meta": {
+  "api": "rahulgokhale.in",
+  "version": "1",
+  "dataset": "ipos",
+  "docs": "https://rahulgokhale.in/api/",
+  "updated_at": "2026-12-20T00:24+05:30",
+  "count": {
+   "issues": 9,
+   "filings": 89
+  },
+  "window": {
+   "issues_closed_within_days": 120,
+   "filings_within_days": 365
+  },
+  "status_note": "'status' is as of meta.updated_at; recompute from 'dates' for the current day (upcoming < open <= close < awaiting < listing <= listed).",
+  "page": "https://rahulgokhale.in/pm/ipos/",
+  "terms": "Free to use with attribution to rahulgokhale.in. Facts as published by SEBI, NSE, BSE, CDSL and NSDL; each record links to the original, which prevails. Not investment advice. Updated once a day: please cache and poll at most a few times a day."
+ },
+ "issues": [
+  {
+   "id": "supreetchemicals",
+   "name": "Supreet Chemicals Limited",
+   "brand": null,
+   "board": "Mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": {
+    "nse": "SUPREET",
+    "bse": null
+   },
+   "isin": null,
+   "face_value": null,
+   "price_band": {
+    "min": 134,
+    "max": 142,
+    "text": "₹134–142",
+    "currency": "INR"
+   },
+   "issue_price": null,
+   "lot_size": 105,
+   "min_investment": 14910,
+   "shares_offered": 29850746,
+   "dates": {
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "allotment": "2026-12-28",
+    "allotment_expected": true,
+    "listing": "2026-12-30",
+    "listing_expected": true
+   },
+   "status": "upcoming",
+   "industry": null,
+   "about": null,
+   "prospectus": {
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
+    "drhp": null
+   },
+   "documents": [
+    {
+     "id": "06299954d652",
+     "company": "Supreet Chemicals Limited",
+     "brand": null,
+     "match_key": "supreetchemicals",
+     "kind": "RHP",
+     "list": "red_herring_documents",
+     "title": "Supreet Chemicals Limited - RHP",
+     "filed_on": "2026-12-16",
+     "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
+    }
+   ],
+   "links": {
+    "tracker": "https://rahulgokhale.in/pm/ipos/"
+   }
+  },
+  {
+   "id": "ecofuelsystems",
+   "name": "Eco Fuel Systems (India) Limited",
+   "brand": null,
+   "board": "SME",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": {
+    "nse": "ECOFUEL",
+    "bse": null
+   },
+   "isin": null,
+   "face_value": null,
+   "price_band": {
+    "min": 102,
+    "max": 108,
+    "text": "₹102–108",
+    "currency": "INR"
+   },
+   "issue_price": null,
+   "lot_size": 1200,
+   "min_investment": 129600,
+   "shares_offered": 6002400,
+   "dates": {
+    "open": "2026-12-21",
+    "close": "2026-12-23",
+    "allotment": "2026-12-24",
+    "allotment_expected": true,
+    "listing": "2026-12-29",
+    "listing_expected": true
+   },
+   "status": "upcoming",
+   "industry": null,
+   "about": null,
+   "prospectus": {
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/eco-fuel-systems-india-limited-rhp_106359.html",
+    "drhp": null
+   },
+   "documents": [
+    {
+     "id": "3d874946addd",
+     "company": "ECO Fuel Systems (India) Limited",
+     "brand": null,
+     "match_key": "ecofuelsystems",
+     "kind": "RHP",
+     "list": "draft_offer_documents",
+     "title": "ECO FUEL SYSTEMS (INDIA) LIMITED - RHP",
+     "filed_on": "2026-12-18",
+     "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/eco-fuel-systems-india-limited-rhp_106359.html"
+    }
+   ],
+   "links": {
+    "tracker": "https://rahulgokhale.in/pm/ipos/"
+   }
+  },
+  {
+   "id": "ndrinvittrust",
+   "name": "NDR InvIT Trust",
+   "brand": null,
+   "board": "Mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": {
+    "nse": "NDRINVIT",
+    "bse": null
+   },
+   "isin": null,
+   "face_value": null,
+   "price_band": {
+    "min": 144,
+    "max": 145,
+    "text": "₹144–145",
+    "currency": "INR"
+   },
+   "issue_price": null,
+   "lot_size": 103,
+   "min_investment": 14935,
+   "shares_offered": 28645845,
+   "dates": {
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "allotment": "2026-12-23",
+    "allotment_expected": true,
+    "listing": "2026-12-28",
+    "listing_expected": true
+   },
+   "status": "open",
+   "industry": null,
+   "about": null,
+   "prospectus": {
+    "rhp": null,
+    "drhp": null
+   },
+   "documents": [],
+   "links": {
+    "tracker": "https://rahulgokhale.in/pm/ipos/"
+   }
+  },
+  {
+   "id": "haritindustries",
+   "name": "Harit Industries Limited",
+   "brand": null,
+   "board": "SME",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": {
+    "nse": "HARITIND",
+    "bse": null
+   },
+   "isin": null,
+   "face_value": null,
+   "price_band": {
+    "min": 114,
+    "max": 120,
+    "text": "₹114–120",
+    "currency": "INR"
+   },
+   "issue_price": null,
+   "lot_size": 1200,
+   "min_investment": 144000,
+   "shares_offered": 6139200,
+   "dates": {
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "allotment": "2026-12-22",
+    "allotment_expected": true,
+    "listing": "2026-12-24",
+    "listing_expected": true
+   },
+   "status": "open",
+   "industry": null,
+   "about": null,
+   "prospectus": {
+    "rhp": null,
+    "drhp": null
+   },
+   "documents": [],
+   "links": {
+    "tracker": "https://rahulgokhale.in/pm/ipos/"
+   }
+  },
+  {
+   "id": "svatantramicrofin",
+   "name": "Svatantra Microfin Limited",
+   "brand": null,
+   "board": "Mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": {
+    "nse": "SVATANTRA",
+    "bse": null
+   },
+   "isin": null,
+   "face_value": null,
+   "price_band": {
+    "min": 104,
+    "max": 110,
+    "text": "₹104–110",
+    "currency": "INR"
+   },
+   "issue_price": null,
+   "lot_size": 136,
+   "min_investment": 14960,
+   "shares_offered": 142828578,
+   "dates": {
+    "open": "2026-12-16",
+    "close": "2026-12-18",
+    "allotment": "2026-12-21",
+    "allotment_expected": true,
+    "listing": "2026-12-23",
+    "listing_expected": true
+   },
+   "status": "awaiting",
+   "industry": null,
+   "about": null,
+   "prospectus": {
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
+    "drhp": null
+   },
+   "documents": [
+    {
+     "id": "8fcb2aca6946",
+     "company": "Svatantra Microfin Limited",
+     "brand": null,
+     "match_key": "svatantramicrofin",
+     "kind": "RHP",
+     "list": "red_herring_documents",
+     "title": "Svatantra Microfin Limited - RHP",
+     "filed_on": "2026-12-11",
+     "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html"
+    }
+   ],
+   "links": {
+    "tracker": "https://rahulgokhale.in/pm/ipos/"
+   }
+  },
+  {
+   "id": "dasrahealthcare",
+   "name": "Dasra Healthcare Limited",
+   "brand": null,
+   "board": "SME",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": {
+    "nse": "DASRA",
+    "bse": null
+   },
+   "isin": null,
+   "face_value": null,
+   "price_band": {
+    "min": 184,
+    "max": 194,
+    "text": "₹184–194",
+    "currency": "INR"
+   },
+   "issue_price": null,
+   "lot_size": 600,
+   "min_investment": 116400,
+   "shares_offered": 3750000,
+   "dates": {
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "allotment": "2026-12-18",
+    "allotment_expected": true,
+    "listing": "2026-12-22",
+    "listing_expected": true
+   },
+   "status": "awaiting",
+   "industry": null,
+   "about": null,
+   "prospectus": {
+    "rhp": null,
+    "drhp": null
+   },
+   "documents": [],
+   "links": {
+    "tracker": "https://rahulgokhale.in/pm/ipos/"
+   }
+  },
+  {
+   "id": "oravelstays",
+   "name": "Oravel Stays Limited",
+   "brand": "OYO (PRISM)",
+   "board": "Mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": {
+    "nse": "PRISMOYO",
+    "bse": null
+   },
+   "isin": "INE561T01021",
+   "face_value": 1,
+   "price_band": {
+    "min": 12,
+    "max": 13,
+    "text": "₹12–13",
+    "currency": "INR"
+   },
+   "issue_price": {
+    "min": 13,
+    "max": 13,
+    "text": "₹13",
+    "currency": "INR"
+   },
+   "lot_size": 1153,
+   "min_investment": 14989,
+   "shares_offered": 1535867422,
+   "dates": {
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "allotment": "2026-12-16",
+    "allotment_expected": true,
+    "listing": "2026-12-18",
+    "listing_expected": false
+   },
+   "status": "listed",
+   "industry": null,
+   "about": null,
+   "prospectus": {
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
+    "drhp": null
+   },
+   "documents": [
+    {
+     "id": "b38d00744a05",
+     "company": "Oravel Stays Limited",
+     "brand": "OYO (PRISM)",
+     "match_key": "oravelstays",
+     "kind": "Prospectus",
+     "list": "red_herring_documents",
+     "title": "Oravel Stays Limited - Prospectus",
+     "filed_on": "2026-12-15",
+     "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-prospectus_106310.html"
+    },
+    {
+     "id": "1af86ecbbb1b",
+     "company": "Oravel Stays Limited",
+     "brand": "OYO (PRISM)",
+     "match_key": "oravelstays",
+     "kind": "RHP",
+     "list": "red_herring_documents",
+     "title": "Oravel Stays Limited - RHP",
+     "filed_on": "2026-12-06",
+     "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html"
+    },
+    {
+     "id": "7b601992747d",
+     "company": "Oravel Stays Limited",
+     "brand": "OYO (PRISM)",
+     "match_key": "oravelstays",
+     "kind": "Addendum",
+     "list": "draft_offer_documents",
+     "title": "Oravel Stays Limited - Addendum to DRHP",
+     "filed_on": "2026-10-26",
+     "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/oravel-stays-limited-addendum-to-drhp_105418.html"
+    }
+   ],
+   "links": {
+    "tracker": "https://rahulgokhale.in/pm/ipos/"
+   }
+  },
+  {
+   "id": "adityacreativeornaments",
+   "name": "Aditya Creative Ornaments Limited",
+   "brand": null,
+   "board": "SME",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": {
+    "nse": "ACOL",
+    "bse": null
+   },
+   "isin": "INE1V0J01013",
+   "face_value": 10,
+   "price_band": {
+    "min": 101,
+    "max": 106,
+    "text": "₹101–106",
+    "currency": "INR"
+   },
+   "issue_price": {
+    "min": 106,
+    "max": 106,
+    "text": "₹106",
+    "currency": "INR"
+   },
+   "lot_size": 1200,
+   "min_investment": 127200,
+   "shares_offered": 4604400,
+   "dates": {
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "allotment": "2026-12-14",
+    "allotment_expected": true,
+    "listing": "2026-12-16",
+    "listing_expected": false
+   },
+   "status": "listed",
+   "industry": null,
+   "about": null,
+   "prospectus": {
+    "rhp": null,
+    "drhp": null
+   },
+   "documents": [],
+   "links": {
+    "tracker": "https://rahulgokhale.in/pm/ipos/"
+   }
+  },
+  {
+   "id": "adanienterprises",
+   "name": "Adani Enterprises Limited",
+   "brand": null,
+   "board": "Mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": {
+    "nse": "AELNCD4",
+    "bse": null
+   },
+   "isin": null,
+   "face_value": null,
+   "price_band": {
+    "min": 1000,
+    "max": 1000,
+    "text": "₹1,000",
+    "currency": "INR"
+   },
+   "issue_price": null,
+   "lot_size": null,
+   "min_investment": null,
+   "shares_offered": 5000000,
+   "dates": {
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "allotment": "2026-12-14",
+    "allotment_expected": true,
+    "listing": "2026-12-16",
+    "listing_expected": true
+   },
+   "status": "listed",
+   "industry": null,
+   "about": null,
+   "prospectus": {
+    "rhp": null,
+    "drhp": null
+   },
+   "documents": [],
+   "links": {
+    "tracker": "https://rahulgokhale.in/pm/ipos/"
+   }
+  }
+ ],
+ "filings": [
+  {
+   "id": "3d874946addd",
+   "company": "ECO Fuel Systems (India) Limited",
+   "brand": null,
+   "match_key": "ecofuelsystems",
+   "kind": "RHP",
+   "list": "draft_offer_documents",
+   "title": "ECO FUEL SYSTEMS (INDIA) LIMITED - RHP",
+   "filed_on": "2026-12-18",
+   "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/eco-fuel-systems-india-limited-rhp_106359.html"
+  },
+  {
+   "id": "df222908aebe",
+   "company": "Prasaditya ARC Limited",
+   "brand": null,
+   "match_key": "prasadityaarc",
+   "kind": "DRHP",
+   "list": "draft_offer_documents",
+   "title": "PRASADITYA ARC LIMITED - DRHP",
+   "filed_on": "2026-12-17",
+   "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/prasaditya-arc-limited-drhp_106354.html"
+  }
+ ]
+}
