@@ -1,26 +1,26 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T01:09:43+05:30",
+ "generated_at": "2026-12-21T14:53:01+05:30",
  "attribution": [
   "IPO data: rahulgokhale.in (facts as published by SEBI, NSE, BSE)",
   "GMP data: gmptoday.in (CC BY 4.0) — unofficial and speculative"
  ],
  "source_health": {
   "ipo_feed": {
-   "last_attempt": "2026-12-21T01:09:41+05:30",
-   "last_success": "2026-12-21T01:09:41+05:30",
+   "last_attempt": "2026-12-21T14:53:01+05:30",
+   "last_success": "2026-12-21T14:53:01+05:30",
    "last_error": null,
    "source_updated_at": "2026-12-20T00:24+05:30",
    "record_count": 123,
    "note": null
   },
   "gmp_feed": {
-   "last_attempt": "2026-12-21T01:09:42+05:30",
-   "last_success": "2026-12-21T01:09:42+05:30",
+   "last_attempt": "2026-12-21T14:53:01+05:30",
+   "last_success": "2026-12-21T14:53:01+05:30",
    "last_error": null,
-   "source_updated_at": "2026-12-20T20:01:48+05:30",
+   "source_updated_at": "2026-12-21T14:01:21+05:30",
    "record_count": 3,
-   "note": "sample feed: 3 of 18 tracked IPOs; 3 matched; 0 unmatched"
+   "note": "sample feed: 3 of 22 tracked IPOs; 3 matched; 0 unmatched"
   }
  },
  "ipos": [
@@ -160,10 +160,22 @@
    "lot_size": 1200,
    "min_investment": 129600.0,
    "shares_offered": 6002400,
-   "issue_size": null,
-   "subscription": null,
-   "supplementary_source": null,
-   "gmp": null,
+   "issue_size": "₹64.83 Cr",
+   "subscription": 0.34,
+   "supplementary_source": "gmptoday.in",
+   "gmp": {
+    "value": 10.0,
+    "min": 0.0,
+    "max": 10.0,
+    "trackers": 6,
+    "base_price": 108.0,
+    "base_price_label": "upper price band",
+    "estimated_listing_price": 118.0,
+    "percent": 9.26,
+    "source": "gmptoday.in",
+    "source_url": "https://gmptoday.in/ipo/ecofuel-systems-india-ltd/",
+    "updated_at": "2026-12-21T14:01:21+05:30"
+   },
    "prospectus_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/eco-fuel-systems-india-limited-rhp_106359.html",
    "source": "rahulgokhale.in IPO feed",
    "source_url": "https://rahulgokhale.in/pm/ipos/"
@@ -227,20 +239,20 @@
    "min_investment": 14553.0,
    "shares_offered": 15039062,
    "issue_size": "₹1100 Cr",
-   "subscription": 3.09,
+   "subscription": 11.13,
    "supplementary_source": "gmptoday.in",
    "gmp": {
-    "value": 266.0,
-    "min": 262.0,
-    "max": 304.0,
-    "trackers": 5,
+    "value": 256.0,
+    "min": 250.0,
+    "max": 303.0,
+    "trackers": 7,
     "base_price": 539.0,
     "base_price_label": "upper price band",
-    "estimated_listing_price": 805.0,
-    "percent": 49.35,
+    "estimated_listing_price": 795.0,
+    "percent": 47.5,
     "source": "gmptoday.in",
     "source_url": "https://gmptoday.in/ipo/anjali-labtech/",
-    "updated_at": "2026-12-20T20:01:48+05:30"
+    "updated_at": "2026-12-21T14:01:21+05:30"
    },
    "prospectus_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html",
    "source": "rahulgokhale.in IPO feed",
@@ -371,20 +383,20 @@
    "min_investment": 14875.0,
    "shares_offered": 60493222,
    "issue_size": "₹3672.80 Cr",
-   "subscription": 2.32,
+   "subscription": 13.38,
    "supplementary_source": "gmptoday.in",
    "gmp": {
-    "value": 90.0,
-    "min": 86.0,
-    "max": 98.0,
-    "trackers": 6,
+    "value": 91.0,
+    "min": 88.0,
+    "max": 95.0,
+    "trackers": 7,
     "base_price": 425.0,
     "base_price_label": "upper price band",
-    "estimated_listing_price": 515.0,
-    "percent": 21.18,
+    "estimated_listing_price": 516.0,
+    "percent": 21.41,
     "source": "gmptoday.in",
     "source_url": "https://gmptoday.in/ipo/carlsberg-india/",
-    "updated_at": "2026-12-20T20:01:48+05:30"
+    "updated_at": "2026-12-21T14:01:21+05:30"
    },
    "prospectus_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html",
    "source": "rahulgokhale.in IPO feed",
