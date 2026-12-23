@@ -1,26 +1,26 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T14:28:04+05:30",
+ "generated_at": "2026-12-24T01:10:40+05:30",
  "attribution": [
   "IPO data: rahulgokhale.in (facts as published by SEBI, NSE, BSE)",
   "GMP data: gmptoday.in (CC BY 4.0) — unofficial and speculative"
  ],
  "source_health": {
   "ipo_feed": {
-   "last_attempt": "2026-12-23T14:28:04+05:30",
-   "last_success": "2026-12-23T14:28:04+05:30",
+   "last_attempt": "2026-12-24T01:10:40+05:30",
+   "last_success": "2026-12-24T01:10:40+05:30",
    "last_error": null,
    "source_updated_at": "2026-12-23T02:05+05:30",
    "record_count": 124,
    "note": null
   },
   "gmp_feed": {
-   "last_attempt": "2026-12-23T14:28:04+05:30",
-   "last_success": "2026-12-23T14:28:04+05:30",
+   "last_attempt": "2026-12-24T01:10:40+05:30",
+   "last_success": "2026-12-24T01:10:40+05:30",
    "last_error": null,
-   "source_updated_at": "2026-12-23T14:00:32+05:30",
+   "source_updated_at": "2026-12-24T00:28:28+05:30",
    "record_count": 3,
-   "note": "sample feed: 3 of 21 tracked IPOs; 3 matched; 0 unmatched"
+   "note": "sample feed: 3 of 19 tracked IPOs; 3 matched; 0 unmatched"
   }
  },
  "ipos": [
@@ -49,10 +49,22 @@
    "lot_size": 56,
    "min_investment": 14840.0,
    "shares_offered": 16191500,
-   "issue_size": null,
+   "issue_size": "₹429.07 Cr",
    "subscription": null,
-   "supplementary_source": null,
-   "gmp": null,
+   "supplementary_source": "gmptoday.in",
+   "gmp": {
+    "value": 18.0,
+    "min": 18.0,
+    "max": 19.0,
+    "trackers": 4,
+    "base_price": 265.0,
+    "base_price_label": "upper price band",
+    "estimated_listing_price": 283.0,
+    "percent": 6.79,
+    "source": "gmptoday.in",
+    "source_url": "https://gmptoday.in/ipo/transline-technologies/",
+    "updated_at": "2026-12-24T00:28:28+05:30"
+   },
    "prospectus_url": null,
    "source": "rahulgokhale.in IPO feed",
    "source_url": "https://rahulgokhale.in/pm/ipos/"
@@ -86,17 +98,17 @@
    "subscription": null,
    "supplementary_source": "gmptoday.in",
    "gmp": {
-    "value": 10.0,
+    "value": 20.0,
     "min": 0.0,
-    "max": 20.0,
-    "trackers": 4,
+    "max": 21.0,
+    "trackers": 3,
     "base_price": 81.0,
     "base_price_label": "upper price band",
-    "estimated_listing_price": 91.0,
-    "percent": 12.35,
+    "estimated_listing_price": 101.0,
+    "percent": 24.69,
     "source": "gmptoday.in",
     "source_url": "https://gmptoday.in/ipo/conceptia-technologies/",
-    "updated_at": "2026-12-23T14:00:32+05:30"
+    "updated_at": "2026-12-24T00:28:28+05:30"
    },
    "prospectus_url": null,
    "source": "rahulgokhale.in IPO feed",
@@ -128,20 +140,20 @@
    "min_investment": 14910.0,
    "shares_offered": 20895523,
    "issue_size": "₹400 Cr",
-   "subscription": 1.66,
+   "subscription": 2.44,
    "supplementary_source": "gmptoday.in",
    "gmp": {
-    "value": 12.0,
-    "min": 11.0,
-    "max": 15.0,
-    "trackers": 5,
+    "value": 10.44,
+    "min": 5.0,
+    "max": 16.0,
+    "trackers": 4,
     "base_price": 142.0,
     "base_price_label": "upper price band",
-    "estimated_listing_price": 154.0,
-    "percent": 8.45,
+    "estimated_listing_price": 152.44,
+    "percent": 7.35,
     "source": "gmptoday.in",
     "source_url": "https://gmptoday.in/ipo/supreet-chemicals-ltd/",
-    "updated_at": "2026-12-23T14:00:32+05:30"
+    "updated_at": "2026-12-24T00:28:28+05:30"
    },
    "prospectus_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
    "source": "rahulgokhale.in IPO feed",
@@ -460,22 +472,10 @@
    "lot_size": 35,
    "min_investment": 14875.0,
    "shares_offered": 60493222,
-   "issue_size": "₹3672.80 Cr",
-   "subscription": 13.38,
-   "supplementary_source": "gmptoday.in",
-   "gmp": {
-    "value": 91.0,
-    "min": 88.0,
-    "max": 95.0,
-    "trackers": 7,
-    "base_price": 425.0,
-    "base_price_label": "upper price band",
-    "estimated_listing_price": 516.0,
-    "percent": 21.41,
-    "source": "gmptoday.in",
-    "source_url": "https://gmptoday.in/ipo/carlsberg-india/",
-    "updated_at": "2026-12-21T14:01:21+05:30"
-   },
+   "issue_size": null,
+   "subscription": null,
+   "supplementary_source": null,
+   "gmp": null,
    "prospectus_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html",
    "source": "rahulgokhale.in IPO feed",
    "source_url": "https://rahulgokhale.in/pm/ipos/"
