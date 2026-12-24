@@ -1,26 +1,26 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T14:36:58+05:30",
+ "generated_at": "2026-12-25T01:07:49+05:30",
  "attribution": [
   "IPO data: rahulgokhale.in (facts as published by SEBI, NSE, BSE)",
   "GMP data: gmptoday.in (CC BY 4.0) — unofficial and speculative"
  ],
  "source_health": {
   "ipo_feed": {
-   "last_attempt": "2026-12-24T14:36:57+05:30",
-   "last_success": "2026-12-24T14:36:57+05:30",
+   "last_attempt": "2026-12-25T01:07:49+05:30",
+   "last_success": "2026-12-25T01:07:49+05:30",
    "last_error": null,
    "source_updated_at": "2026-12-24T01:45+05:30",
    "record_count": 125,
    "note": null
   },
   "gmp_feed": {
-   "last_attempt": "2026-12-24T14:36:58+05:30",
-   "last_success": "2026-12-24T14:36:58+05:30",
+   "last_attempt": "2026-12-25T01:07:49+05:30",
+   "last_success": "2026-12-25T01:07:49+05:30",
    "last_error": null,
-   "source_updated_at": "2026-12-24T14:00:54+05:30",
+   "source_updated_at": "2026-12-24T20:00:53+05:30",
    "record_count": 3,
-   "note": "sample feed: 3 of 19 tracked IPOs; 3 matched; 0 unmatched"
+   "note": "sample feed: 3 of 19 tracked IPOs; 2 matched; 1 unmatched"
   }
  },
  "ipos": [
@@ -54,7 +54,7 @@
    "supplementary_source": "gmptoday.in",
    "gmp": {
     "value": 18.0,
-    "min": 18.0,
+    "min": 14.0,
     "max": 19.0,
     "trackers": 4,
     "base_price": 265.0,
@@ -63,7 +63,7 @@
     "percent": 6.79,
     "source": "gmptoday.in",
     "source_url": "https://gmptoday.in/ipo/transline-technologies/",
-    "updated_at": "2026-12-24T14:00:54+05:30"
+    "updated_at": "2026-12-24T20:00:53+05:30"
    },
    "prospectus_url": null,
    "source": "rahulgokhale.in IPO feed",
@@ -174,7 +174,7 @@
     "percent": 24.69,
     "source": "gmptoday.in",
     "source_url": "https://gmptoday.in/ipo/conceptia-technologies/",
-    "updated_at": "2026-12-24T14:00:54+05:30"
+    "updated_at": "2026-12-24T20:00:53+05:30"
    },
    "prospectus_url": null,
    "source": "rahulgokhale.in IPO feed",
