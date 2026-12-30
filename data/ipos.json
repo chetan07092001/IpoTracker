@@ -1,26 +1,26 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T15:12:04+05:30",
+ "generated_at": "2026-12-31T01:52:57+05:30",
  "attribution": [
   "IPO data: rahulgokhale.in (facts as published by SEBI, NSE, BSE)",
   "GMP data: gmptoday.in (CC BY 4.0) — unofficial and speculative"
  ],
  "source_health": {
   "ipo_feed": {
-   "last_attempt": "2026-12-30T15:12:04+05:30",
-   "last_success": "2026-12-30T15:12:04+05:30",
+   "last_attempt": "2026-12-31T01:52:56+05:30",
+   "last_success": "2026-12-31T01:52:56+05:30",
    "last_error": null,
    "source_updated_at": "2026-12-30T03:07+05:30",
    "record_count": 117,
    "note": null
   },
   "gmp_feed": {
-   "last_attempt": "2026-12-30T15:12:04+05:30",
-   "last_success": "2026-12-30T15:12:04+05:30",
+   "last_attempt": "2026-12-31T01:52:56+05:30",
+   "last_success": "2026-12-31T01:52:56+05:30",
    "last_error": null,
-   "source_updated_at": "2026-12-30T15:00:26+05:30",
+   "source_updated_at": "2026-12-31T00:57:11+05:30",
    "record_count": 3,
-   "note": "sample feed: 3 of 8 tracked IPOs; 3 matched; 0 unmatched"
+   "note": "sample feed: 3 of 5 tracked IPOs; 3 matched; 0 unmatched"
   }
  },
  "ipos": [
@@ -50,20 +50,20 @@
    "min_investment": 14840.0,
    "shares_offered": 11334050,
    "issue_size": "₹429.07 Cr",
-   "subscription": 9.34,
+   "subscription": 12.2,
    "supplementary_source": "gmptoday.in",
    "gmp": {
-    "value": 3.0,
-    "min": 2.75,
+    "value": 2.75,
+    "min": 2.0,
     "max": 18.0,
-    "trackers": 5,
+    "trackers": 4,
     "base_price": 265.0,
     "base_price_label": "upper price band",
-    "estimated_listing_price": 268.0,
-    "percent": 1.13,
+    "estimated_listing_price": 267.75,
+    "percent": 1.04,
     "source": "gmptoday.in",
     "source_url": "https://gmptoday.in/ipo/transline-technologies/",
-    "updated_at": "2026-12-30T15:00:26+05:30"
+    "updated_at": "2026-12-31T00:57:11+05:30"
    },
    "prospectus_url": null,
    "source": "rahulgokhale.in IPO feed",
@@ -128,20 +128,20 @@
    "min_investment": 14946.0,
    "shares_offered": 29685953,
    "issue_size": "₹435 Cr",
-   "subscription": 4.16,
+   "subscription": 5.89,
    "supplementary_source": "gmptoday.in",
    "gmp": {
-    "value": 2.0,
+    "value": 1.25,
     "min": 0.0,
     "max": 2.0,
-    "trackers": 5,
+    "trackers": 4,
     "base_price": 106.0,
     "base_price_label": "upper price band",
-    "estimated_listing_price": 108.0,
-    "percent": 1.89,
+    "estimated_listing_price": 107.25,
+    "percent": 1.18,
     "source": "gmptoday.in",
     "source_url": "https://gmptoday.in/ipo/oswal-cables-limited/",
-    "updated_at": "2026-12-30T15:00:26+05:30"
+    "updated_at": "2026-12-31T00:57:11+05:30"
    },
    "prospectus_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html",
    "source": "rahulgokhale.in IPO feed",
@@ -173,20 +173,20 @@
    "min_investment": 129600.0,
    "shares_offered": 1865600,
    "issue_size": "₹21.07 Cr",
-   "subscription": 832.17,
+   "subscription": 1037.31,
    "supplementary_source": "gmptoday.in",
    "gmp": {
     "value": 45.0,
     "min": 20.0,
-    "max": 45.0,
-    "trackers": 5,
+    "max": 52.0,
+    "trackers": 4,
     "base_price": 81.0,
     "base_price_label": "upper price band",
     "estimated_listing_price": 126.0,
     "percent": 55.56,
     "source": "gmptoday.in",
     "source_url": "https://gmptoday.in/ipo/conceptia-technologies/",
-    "updated_at": "2026-12-30T15:00:26+05:30"
+    "updated_at": "2026-12-31T00:57:11+05:30"
    },
    "prospectus_url": null,
    "source": "rahulgokhale.in IPO feed",
