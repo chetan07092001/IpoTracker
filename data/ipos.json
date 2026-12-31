@@ -1,26 +1,26 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T01:52:57+05:30",
+ "generated_at": "2026-12-31T15:12:56+05:30",
  "attribution": [
   "IPO data: rahulgokhale.in (facts as published by SEBI, NSE, BSE)",
   "GMP data: gmptoday.in (CC BY 4.0) — unofficial and speculative"
  ],
  "source_health": {
   "ipo_feed": {
-   "last_attempt": "2026-12-31T01:52:56+05:30",
-   "last_success": "2026-12-31T01:52:56+05:30",
+   "last_attempt": "2026-12-31T15:12:56+05:30",
+   "last_success": "2026-12-31T15:12:56+05:30",
    "last_error": null,
    "source_updated_at": "2026-12-30T03:07+05:30",
    "record_count": 117,
    "note": null
   },
   "gmp_feed": {
-   "last_attempt": "2026-12-31T01:52:56+05:30",
-   "last_success": "2026-12-31T01:52:56+05:30",
+   "last_attempt": "2026-12-31T15:12:56+05:30",
+   "last_success": "2026-12-31T15:12:56+05:30",
    "last_error": null,
-   "source_updated_at": "2026-12-31T00:57:11+05:30",
-   "record_count": 3,
-   "note": "sample feed: 3 of 5 tracked IPOs; 3 matched; 0 unmatched"
+   "source_updated_at": "2026-12-31T14:00:21+05:30",
+   "record_count": 1,
+   "note": "sample feed: 1 of 5 tracked IPOs; 0 matched; 1 unmatched"
   }
  },
  "ipos": [
